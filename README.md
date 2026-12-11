@@ -3,13 +3,23 @@
 A cozy 3D island farming game in a single HTML file (Three.js inlined,
 zero external assets — every texture, model and sound is procedural).
 
-**Play:** https://bubu-agent.github.io/solmara-isle/game/?v=2000
+**Play:** https://bubu-agent.github.io/solmara-isle/game/?v=2101
 
-**v2.0 · REALISTIC** — 1024px procedural textures with bump mapping + 16× anisotropy,
-anti-aliased rendering up to 2.5× pixel ratio, a detailed 3D hero (face, hair, scarf,
-backpack, fingers, boot soles), a majestic horizon of distant snow-capped islands with
-a sweeping lighthouse and waterfall, and realistic fading boot footprints left by
-every step (wet sand and mud hold them longest).
+**v2.1 · LIVING HERO** — a fully articulated human farmer (real proportions,
+shoulder/elbow/wrist + hip/knee/ankle joints, spine/chest/neck, detailed face,
+layered hair, woven straw hat, fingers) with fluid procedural animation:
+breathing, looking around, blinking, walk/run gait with ground-clamped feet,
+jumping and landing squash, and timed farm performances — hoeing twice with
+dirt bursts, kneeling to sow, pouring from a watering can, cutting and
+basketing harvests, shaking fruit trees. Anti-clip physics: swept capsule
+movement (4 cm sub-steps, no tunnelling), oriented-box/capsule solids with
+real top heights for raised beds, counters, benches, tents and buildings,
+full-body probes (head/chest/hands/elbows/knees/backpack/tool tips) that can
+never enter a solid, feet glued exactly to the support surface, and a
+ray-marched camera boom that stops before terrain, walls and canopies.
+Graphics: 1024px procedural PBR-style textures with bump + roughness maps,
+image-based sky ambience, alpha-shaped grass strands, soft 4K shadows,
+anti-aliased rendering up to 3× pixel ratio.
 
 ## Features
 - 🌅 Living island: beach + dock + sailboat, pine forest, pond with an
@@ -44,5 +54,6 @@ scroll to zoom · M mute
 Single-file Three.js, procedural canvas PBR-style textures (grass,
 soil, wood, bark, stone, leaves, roof tiles, plaster, cobblestone),
 vertex-coloured smooth terrain, custom sky/water/grass shaders,
-soft shadows. `?test=1` runs a 17-check programmatic self-test
-(collision, farming loop, build validation).
+soft shadows. `?test=1` runs a 26-check programmatic self-test
+(collision, anti-tunnelling, camera clipping, articulated hero poses,
+farming loop, build validation).
