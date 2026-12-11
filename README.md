@@ -3,11 +3,12 @@
 A cozy 3D island farming game in a single HTML file (Three.js inlined,
 zero external assets — every texture, model and sound is procedural).
 
-**Play:** https://bubu-agent.github.io/solmara-isle/game/?v=2101
+**Play:** https://bubu-agent.github.io/solmara-isle/game/?v=3000
 
-**v2.1 · LIVING HERO** — a fully articulated human farmer (real proportions,
-shoulder/elbow/wrist + hip/knee/ankle joints, spine/chest/neck, detailed face,
-layered hair, woven straw hat, fingers) with fluid procedural animation:
+**v3.0 · PETANI MULUS** — the smooth v6.4 farmer (straw hat, green shirt,
+blue overalls, yellow boots, sprayer backpack; one continuous skinned arm
+mesh per arm with no visible joints or seams, smooth-shaded sculpted
+surfaces) with fluid procedural animation:
 breathing, looking around, blinking, walk/run gait with ground-clamped feet,
 jumping and landing squash, and timed farm performances — hoeing twice with
 dirt bursts, kneeling to sow, pouring from a watering can, cutting and
