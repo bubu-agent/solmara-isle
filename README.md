@@ -3,7 +3,13 @@
 A cozy 3D island farming game in a single HTML file (Three.js inlined,
 zero external assets — every texture, model and sound is procedural).
 
-**Play:** https://bubu-agent.github.io/solmara-isle/game/
+**Play:** https://bubu-agent.github.io/solmara-isle/game/?v=2000
+
+**v2.0 · REALISTIC** — 1024px procedural textures with bump mapping + 16× anisotropy,
+anti-aliased rendering up to 2.5× pixel ratio, a detailed 3D hero (face, hair, scarf,
+backpack, fingers, boot soles), a majestic horizon of distant snow-capped islands with
+a sweeping lighthouse and waterfall, and realistic fading boot footprints left by
+every step (wet sand and mud hold them longest).
 
 ## Features
 - 🌅 Living island: beach + dock + sailboat, pine forest, pond with an
@@ -38,5 +44,5 @@ scroll to zoom · M mute
 Single-file Three.js, procedural canvas PBR-style textures (grass,
 soil, wood, bark, stone, leaves, roof tiles, plaster, cobblestone),
 vertex-coloured smooth terrain, custom sky/water/grass shaders,
-soft shadows. `?test=1` runs a 15-check programmatic self-test
+soft shadows. `?test=1` runs a 17-check programmatic self-test
 (collision, farming loop, build validation).
